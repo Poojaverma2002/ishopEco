@@ -1,0 +1,14 @@
+{
+  "scripts": {
+  "dev": "concurrently -n \"BACKEND,FRONTEND\" -c \"green,blue\" \"npm run dev --prefix backend\" \"npm run dev --prefix frontend\""
+},
+  "devDependencies": {
+    "concurrently": "^9.2.1"
+  },
+  "dependencies": {
+    "cors": "^2.8.6",
+    "express": "^5.2.1",
+    "express-fileupload": "^1.5.2",
+    "mongoose": "^9.4.1"
+  }
+}

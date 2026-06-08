@@ -1,0 +1,4 @@
+{
+  "ignore": ["node_modules", "../frontend", ".next"],
+  "watch": ["server.js", "routes", "controllers"]
+}
